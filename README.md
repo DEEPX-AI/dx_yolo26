@@ -143,13 +143,14 @@ yolo26n_seg_preopt_async -m assets/models/pre_optimized_yolo26n-seg.dxnn -v inpu
 IMAGE_INSTALL:append = " dx-yolo26 dx-yolo26-sample"
 ```
 
-`dx-yolo26` holds the applications with their postprocess parameters and the
-sample images; `dx-yolo26-sample` is a separate recipe carrying the asset bundle
-(models and video clips) under `/etc/dx-yolo26-sample`, which is where an
-application runs with no arguments. The recipe builds the async variants only and
-passes `-DDXYOLO26_DATA_DIR=${datadir}/dx_yolo26`. Since 0.2.1 the bundle has no
-still images of its own: its `sample/img` links to the images this package
-installs under `${datadir}/dx_yolo26/sample/img`.
+`dx-yolo26` holds the applications with their postprocess parameters;
+`dx-yolo26-sample` is a separate recipe carrying the asset bundle (models, video
+clips and sample images) under `/etc/dx-yolo26-sample`, which is where an
+application runs with no arguments. The recipe builds the async variants only,
+passes `-DDXYOLO26_DATA_DIR=${datadir}/dx_yolo26`, and leaves the in-tree sample
+images out (`-DDXYOLO26_INSTALL_SAMPLES=OFF`) so they are not shipped twice: the
+bundle carries the same files as `sample/img` of this repository, `SOURCE.md`
+included.
 
 Since 0.2.0 the bundle carries the pre-optimized models for object detection, pose
 estimation and instance segmentation (see [Pre-optimized models](#pre-optimized-models)),
