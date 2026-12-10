@@ -188,3 +188,8 @@ notice:
 
 The sample images are for evaluation and development only; the source and license
 of each one is listed in [sample/img/SOURCE.md](./sample/img/SOURCE.md).
+
+The `.dxnn` models are compiled from
+[Ultralytics](https://github.com/ultralytics/ultralytics) YOLO26 weights, which are
+licensed under [AGPL-3.0](https://www.gnu.org/licenses/agpl-3.0.html); check the
+[upstream terms](https://www.ultralytics.com/license) before commercial use.
