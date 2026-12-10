@@ -173,3 +173,18 @@ own: it is not a fork and is not kept in sync with it. The shared
 runner/processor/visualizer framework under `src/cpp_example/common/` carries only
 what the five applications need - code for other model families and other tasks is
 not part of this package.
+
+## License
+
+See [LICENSE](./LICENSE) for terms of use.
+
+Bundled third-party source code, each file carrying its own copyright and license
+notice:
+
+| Component | File | License |
+| --- | --- | --- |
+| [cxxopts](https://github.com/jarro2783/cxxopts) 3.1.1 | `extern/cxxopts.hpp` | MIT, Copyright (c) 2014-2022 Jarryd Beck |
+| [JSON for Modern C++](https://github.com/nlohmann/json) 3.11.3 | `src/cpp_example/common/third_party/nlohmann_json.hpp` | MIT, Copyright (c) 2013-2023 Niels Lohmann |
+
+The sample images are for evaluation and development only; the source and license
+of each one is listed in [sample/img/SOURCE.md](./sample/img/SOURCE.md).
